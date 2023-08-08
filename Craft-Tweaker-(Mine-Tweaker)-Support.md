@@ -5,7 +5,7 @@ import necrotempus.crafttweaker.BossBar;
 ```
 
 ```Js
-BossBar.customize("entity.boss.class.name", int_rgb_color, "flat | notched_6 | notched_10 | notched_12 | notched_20 | none");
+BossBar.customize("entity.boss.class.name", "flat | notched_6 | notched_10 | notched_12 | notched_20 | none", int_rgb_color);
 ```
 ### Examples
 ```JS
