@@ -1,14 +1,14 @@
-Bukkit class
+### Bukkit class
 ```Java
     public static BossBar createBossBar(String title, BarColor color, BarStyle style, BarFlag... flags);
 ```
 
-Server class
+### Server class
 ```Java
     public static BossBar createBossBar(String title, BarColor color, BarStyle style, BarFlag... flags);
 ```
 
-Player class
+### Player class
 ```Java
     /**
      * Sends a title and a subtitle message to the player. If either of these
@@ -278,7 +278,7 @@ Player class
     public void setPlayerListHeaderFooter(String header, String footer);
 ```
 
-BossBar class
+### BossBar class
 ```Java
 
     /**
