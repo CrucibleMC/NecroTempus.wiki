@@ -1,7 +1,8 @@
+### Method
 ```Js
 mods.necrotempus.BossBar.customize("entity.boss.class.name", int_rgb_color, "flat | notched_6 | notched_10 | notched_12 | notched_20 | none");
 ```
-### Examples:
+### Examples
 ```JS
 mods.necrotempus.BossBar.customize("twilightforest.entity.boss.EntityTFNaga", 39244, "notched_6");
 ```
