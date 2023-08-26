@@ -1,3 +1,8 @@
+# Craft Tweaker (Mine Tweaker)
+
+### With the *customize* method, you can add a BossBar customization filter.
+When the client is going to render a boss, and it is of the filtered type, it will use the defined style instead of the default one, so you can change the bars for certain types of mobs, different from the default pink one.
+
 ### Method
 
 ```Java
