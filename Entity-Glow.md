@@ -10,6 +10,12 @@ The client setting `enableEntityGlow` controls the renderer, and `glowOutlineWid
 
 `glowDebugKey` is documented in source as development-only and defaults to off. It adds local test key bindings; it is not required to use server-driven glow.
 
+## Captured example
+
+![A Pig is partly hidden behind a stone wall while its full cyan outline remains visible through the wall.](wiki-assets/screenshots/entity-glow.png)
+
+The F2 capture shows the `0x44AAFF` outline on a Pig, with a stone wall covering roughly half of its body. The complete outline makes the entity visible through the obstruction. Captured in a local Crucible 1.7.10 server with `enableEntityGlow=true` and `glowOutlineWidth=1`.
+
 ## Verify
 
 Call `GlowManager.glow` for an entity visible to the target client, then call `GlowManager.unglow` to remove it. Confirm the outline color and width, and check that the viewer is the player receiving the API call.

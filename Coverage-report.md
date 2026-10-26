@@ -26,7 +26,7 @@ The config reference lists all 22 settings declared by `NecroTempusConfig`, incl
 
 ## Captures
 
-The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each indexed visual feature/state. Nine states have real client captures: boss bars, titles, action bars, player list, scoreboard, custom glyphs, modern fonts, chat heads, and the Crucible server-list icon. The glyph and modern-font entries share one screenshot. Entity glow remains pending because no outline was visible in the tested Angelica client. No synthetic imagery or placeholder image files are used.
+The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each indexed visual feature/state, and all 10 have real client captures. The glow capture shows the full Pig outline through a stone wall that obscures about half of its body. The custom glyph and modern-font entries share one screenshot. No synthetic imagery or placeholder image files are used.
 
 ## Known gaps and maintainer TODOs
 
@@ -43,9 +43,9 @@ The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each inde
 
 - Source claims are pinned to the revision above and indexed in [Source evidence](Source-evidence).
 - The client was launched against an isolated local Crucible server to produce the captures. The local screenshot harness passed the Gradle test suite, and `gradlew.bat build` completed successfully.
-- The final local scan checked 30 Wiki Markdown pages (28 planned pages and two preserved legacy pages), all internal page links, paired code fences, duplicate headings, and local image targets. It found no broken links, missing images, unpaired fences, or duplicate headings.
-- All Markdown image references resolve to real PNGs. The manifest contains 10 visual states: nine complete and one pending.
-- The planned page inventory and both preserved legacy pages are present. `git diff --check` is clean; no pre-existing Wiki page is deleted.
+- The final local scan checked 29 Wiki Markdown pages (27 planned pages and two preserved legacy pages), all internal page links, paired code fences, duplicate headings, and local image targets. It found no broken links, missing images, unpaired fences, or duplicate headings.
+- All Markdown image references resolve to real PNGs. The manifest contains 10 visual states, all complete.
+- The 27 planned pages and two preserved legacy pages are present. The obsolete duplicate CraftTweaker page was removed after its content and screenshots were consolidated into [CraftTweaker](CraftTweaker). `git diff --check` is clean.
 
 ## See also
 

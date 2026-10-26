@@ -56,12 +56,13 @@ This manifest tracks real client captures for NecroTempus's user-facing visual f
 
 ### Entity glow
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `entity-glow.png`
 - **Target:** [Entity glow](Entity-Glow), Display behavior
-- **Alt text:** An entity outlined in the configured glow color and width.
-- **Caption:** Example per-viewer entity outline.
-- **Reproduction state:** Local Crucible 1.7.10 server with client `enableEntityGlow=true` and `glowOutlineWidth=1`. The harness spawned a visible named Pig and called `GlowManager.glow` with RGB `0x44AAFF` for 200 ticks. The entity and name rendered, but no outline was visible in this Angelica client; no glow screenshot was published. Check the packet/render path before retrying.
+- **Alt text:** A Pig is partly hidden behind a stone wall while its full cyan outline remains visible through the wall.
+- **Caption:** The cyan entity outline reveals the full Pig silhouette where a stone wall obscures about half of its body.
+- **Reproduction state:** Local Crucible 1.7.10 server with client `enableEntityGlow=true` and `glowOutlineWidth=1`. The test Pig received RGB `0x44AAFF`; captured with Minecraft's F2 function at 20:21:10 while it was partly behind a stone wall.
+- **Image:** ![A Pig is partly hidden behind a stone wall while its full cyan outline remains visible through the wall.](wiki-assets/screenshots/entity-glow.png)
 
 ### Custom glyphs
 
