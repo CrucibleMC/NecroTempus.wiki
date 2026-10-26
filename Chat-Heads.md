@@ -25,6 +25,12 @@ Chat heads use the same skin resolver as the player list: entity skin, profile t
 
 Join a server with another player present and check a message whose sender identity or visible name is available. If detection is unreliable on that server, test `UUID_ONLY` and `UUID_AND_HEURISTIC` separately and review the [sender-detection settings](Configuration).
 
+### Captured example
+
+![A head appears beside a chat message from the local Developer profile.](wiki-assets/screenshots/chat-heads.png)
+
+*Captured after the local test player sent a normal chat message. This confirms the local sender path; a second-player UUID lookup was not exercised.*
+
 ## See also
 
 - [Player list](Player-List)

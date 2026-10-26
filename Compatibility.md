@@ -12,6 +12,12 @@ The team mixin raises the Bukkit scoreboard prefix and suffix cap to 32 characte
 
 The client checks the server's extended mod-list data for `Crucible` and `necrotempus` entries. When it finds them, the server list draws a NecroTempus icon and a tooltip with the advertised mod count. This is a client-side indicator based on server-list metadata; it does not test the server's gameplay compatibility.
 
+### Captured example
+
+![The reachable local Crucible server entry displays a NecroTempus icon in the multiplayer list.](wiki-assets/screenshots/server-detection.png)
+
+*The local entry is the bottom row. The two disconnected rows above it are unrelated saved client entries. This capture verifies the icon; the hover text showed latency only, so the custom mod-count tooltip was not captured.*
+
 ## Angelica
 
 When Angelica is loaded, client mixins can route glyphs, modern-font entries, and chat-head rendering through its batching font renderer. The main `glyphs` and `modernFonts` settings and their matching `angelicaGlyphsIntegration` and `angelicaModernFontsIntegration` settings control font integration. Entity glow selects an Angelica GL-state implementation when Angelica is present.

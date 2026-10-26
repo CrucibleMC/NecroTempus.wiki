@@ -6,30 +6,33 @@ This manifest tracks real client captures for NecroTempus's user-facing visual f
 
 ### Boss bars
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `boss-bars.png`
 - **Target:** [Boss bars](Boss-Bars), Display behavior
 - **Alt text:** NecroTempus boss bar showing its title, fill, color, and style.
 - **Caption:** Example custom boss bar rendered by a NecroTempus client.
-- **Reproduction state:** On a compatible server, create a `BossBar` through `BossBarManager`, add the test player as a viewer, make it visible, and keep the bar active while capturing. A Wither boss was spawned during the local client session, but the display was out of view and no clean boss-bar image was obtained.
+- **Reproduction state:** Local Crucible 1.7.10 server. The test harness created a blue `NOTCHED_10` bar at 72 percent, added the connected player, and captured it with Minecraft's F2 screenshot function.
+- **Image:** ![A blue NecroTempus boss bar shows its title, 72 percent fill, and notched style.](wiki-assets/screenshots/boss-bars.png)
 
 ### Titles
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `titles.png`
 - **Target:** [Titles](Titles), Display behavior
 - **Alt text:** A title and subtitle displayed together at the center of the game screen.
 - **Caption:** Example title and subtitle with their configured fade timings.
-- **Reproduction state:** On a compatible server, send a `TitleComponent` containing both a title and subtitle to the test player through `TitleManager`; capture while both elements are visible.
+- **Reproduction state:** Local Crucible 1.7.10 server. The test harness sent a `TitleComponent` with title and subtitle through `TitleManager`; captured while both were visible with F2.
+- **Image:** ![A title and subtitle appear together at the center of the game screen.](wiki-assets/screenshots/titles.png)
 
 ### Action bars
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `action-bars.png`
 - **Target:** [Action bars](Action-Bars), Display behavior
 - **Alt text:** A NecroTempus action-bar message above the hotbar.
 - **Caption:** Example action-bar text sent by server code.
-- **Reproduction state:** On a compatible server, send an `ActionBar` to the test player through `ActionBarManager`; capture before the overlay counter expires. The `time` value's documented unit and valid range remain unknown.
+- **Reproduction state:** Local Crucible 1.7.10 server. The test harness sent an `ActionBar` to the connected player through `ActionBarManager`; captured above the hotbar before the overlay counter expired. The `time` value's documented unit and valid range remain unknown.
+- **Image:** ![A NecroTempus action-bar message appears just above the hotbar.](wiki-assets/screenshots/action-bars.png)
 
 ### Player list
 
@@ -38,7 +41,7 @@ This manifest tracks real client captures for NecroTempus's user-facing visual f
 - **Target:** [Player list](Player-List), Display behavior
 - **Alt text:** A custom player list with header, player heads, ping, and footer.
 - **Caption:** Example custom Tab list with a header and footer.
-- **Reproduction state:** On a compatible server with at least one other player/profile available, send a `PlayerTab` containing header, footer, and a cell; open the player list and capture while visible.
+- **Reproduction state:** The local harness sent a `PlayerTab` with header, footer, and a player cell. The Tab key was pressed, but this UI controller does not keep it held long enough to display Minecraft's player list. Capture remains pending; a manual held-Tab capture is still needed.
 
 ### Scoreboard
 
@@ -57,7 +60,7 @@ This manifest tracks real client captures for NecroTempus's user-facing visual f
 - **Target:** [Entity glow](Entity-Glow), Display behavior
 - **Alt text:** An entity outlined in the configured glow color and width.
 - **Caption:** Example per-viewer entity outline.
-- **Reproduction state:** On a compatible server, call `GlowManager.glow` for an entity visible to the test player, set a short positive duration, and capture before it expires. Record the selected RGB color and `glowOutlineWidth` in the final caption.
+- **Reproduction state:** Local Crucible 1.7.10 server with client `enableEntityGlow=true` and `glowOutlineWidth=1`. The harness spawned a visible named Pig and called `GlowManager.glow` with RGB `0x44AAFF` for 200 ticks. The entity and name rendered, but no outline was visible in this Angelica client; no glow screenshot was published. Check the packet/render path before retrying.
 
 ### Custom glyphs
 
@@ -81,21 +84,23 @@ This manifest tracks real client captures for NecroTempus's user-facing visual f
 
 ### Chat heads
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `chat-heads.png`
 - **Target:** [Chat heads](Chat-Heads), Sender lookup
 - **Alt text:** A player head appears beside a message from a recognized sender.
 - **Caption:** Example chat message resolved to the sender's player profile.
-- **Reproduction state:** Join a server with a second player and send a message whose packet provides a sender UUID; keep `ChatHeads=true`, ensure the sender skin is available, and capture the message with its head.
+- **Reproduction state:** Local Crucible 1.7.10 server. The connected `Developer` profile sent a normal chat message; the rendered message included its player head and was captured with F2. This confirms the local sender path; a second-player UUID lookup was not exercised.
+- **Image:** ![A head appears beside a chat message from the local Developer profile.](wiki-assets/screenshots/chat-heads.png)
 
 ### Server detection
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `server-detection.png`
 - **Target:** [Compatibility](Compatibility), Crucible server-list detection
-- **Alt text:** A Crucible server entry shows the NecroTempus icon and tooltip in the multiplayer list.
-- **Caption:** Example server-list detection from Crucible extended ping data.
-- **Reproduction state:** Configure a reachable Crucible server that advertises the `Crucible` and `necrotempus` mod-data keys in extended server-list ping data. Refresh the multiplayer list and capture its entry with the NecroTempus icon and tooltip.
+- **Alt text:** A reachable Crucible server entry displays the NecroTempus icon in the multiplayer list.
+- **Caption:** The local Crucible entry displays its NecroTempus icon from extended ping data.
+- **Reproduction state:** Local Crucible 1.7.10 server advertised the `Crucible` and `necrotempus` mod-data keys. After refreshing the list, the local row showed the NecroTempus icon. Its hover text showed latency only, so the custom mod-count tooltip was not captured. Two unrelated disconnected saved entries are visible above it.
+- **Image:** ![A reachable Crucible server entry displays a NecroTempus icon in the multiplayer list.](wiki-assets/screenshots/server-detection.png)
 
 ## See also
 

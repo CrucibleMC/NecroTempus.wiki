@@ -8,6 +8,12 @@ The server sends an action-bar component to selected players. The client passes 
 
 Use the [ActionBar API](ActionBar-API) to create, send, or remove an action bar. The current API serializes the unformatted text string.
 
+### Captured example
+
+![A NecroTempus action-bar message appears just above the hotbar.](wiki-assets/screenshots/action-bars.png)
+
+*Captured from a local server-sent `ActionBar` before its display counter expired.*
+
 ## Verify
 
 Send an action bar from server code to a connected NecroTempus client and confirm that it appears above the hotbar. If it does not appear, check that the server sent the packet and the client received the NecroTempus mod channel.

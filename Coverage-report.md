@@ -26,7 +26,7 @@ The config reference lists all 22 settings declared by `NecroTempusConfig`, incl
 
 ## Captures
 
-The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each indexed visual feature/state. Three states are complete: the scoreboard, custom glyph, and modern-font sample. The glyph and modern-font entries share one real client screenshot. Seven are pending because the required server or mod state was not available for a clean capture: boss bars, titles, action bars, player list, entity glow, chat heads, and Crucible server detection. No synthetic imagery or placeholder image files are used.
+The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each indexed visual feature/state. Eight states have real client captures: boss bars, titles, action bars, scoreboard, custom glyphs, modern fonts, chat heads, and the Crucible server-list icon. The glyph and modern-font entries share one screenshot. Player-list and entity-glow captures remain pending: the UI controller could not hold Tab open, and no glow outline was visible in the tested Angelica client. No synthetic imagery or placeholder image files are used.
 
 ## Known gaps and maintainer TODOs
 
@@ -42,9 +42,9 @@ The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each inde
 ## Validation status
 
 - Source claims are pinned to the revision above and indexed in [Source evidence](Source-evidence).
-- Gradle task discovery was checked with `gradlew.bat tasks --all`; the client was launched to produce the captures. The Gradle test suite and a full build were not run as part of this documentation change.
+- The client was launched against an isolated local Crucible server to produce the captures. The local screenshot harness passed the Gradle test suite, and `gradlew.bat build` completed successfully.
 - The final local scan checked 30 Wiki Markdown pages (28 planned pages and two preserved legacy pages), all internal page links, paired code fences, duplicate headings, and local image targets. It found no broken links, missing images, unpaired fences, or duplicate headings.
-- All six Markdown image references resolve to the two real PNGs. The manifest contains 10 visual states: three complete and seven pending.
+- All Markdown image references resolve to real PNGs. The manifest contains 10 visual states: eight complete and two pending.
 - The planned page inventory and both preserved legacy pages are present. `git diff --check` is clean; no pre-existing Wiki page is deleted.
 
 ## See also

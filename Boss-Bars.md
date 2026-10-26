@@ -10,6 +10,12 @@ Default adapters define styles for the Ender Dragon, Wither, Botania's Gaia Guar
 
 Server plugins can create and send custom bars through the [BossBar API](BossBar-API). CraftTweaker can register client-side adapters; see [CraftTweaker](CraftTweaker).
 
+### Captured example
+
+![A blue NecroTempus boss bar shows its title, 72 percent fill, and notched style.](wiki-assets/screenshots/boss-bars.png)
+
+*Captured on the local Crucible server with a blue, ten-notch bar at 72 percent.*
+
 ## Requirements and verification
 
 Use a compatible NecroTempus client. For a server-managed bar, the server-side caller must add the viewer to the bar and set its visible state. To verify a converted bar, render a supported boss that exposes the vanilla boss display interface.
