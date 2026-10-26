@@ -14,6 +14,12 @@ The player-list settings are in [Configuration](Configuration): `PlayerTab`, `dr
 
 Open the player list while connected to a server. Check that any supplied header/footer appears, then compare the head and ping display after changing the corresponding client setting and restarting.
 
+## Captured example
+
+![A custom player list shows its header, the Developer profile head and name, ping bars, and footer.](wiki-assets/screenshots/player-list.png)
+
+*Captured on the local Crucible server with Tab held while pressing F2. This example contains one player cell.*
+
 ## See also
 
 - [PlayerTab API](PlayerTab-API)

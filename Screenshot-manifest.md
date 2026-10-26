@@ -36,12 +36,13 @@ This manifest tracks real client captures for NecroTempus's user-facing visual f
 
 ### Player list
 
-- **Status:** Pending
+- **Status:** Complete
 - **Filename:** `player-list.png`
 - **Target:** [Player list](Player-List), Display behavior
-- **Alt text:** A custom player list with header, player heads, ping, and footer.
-- **Caption:** Example custom Tab list with a header and footer.
-- **Reproduction state:** The local harness sent a `PlayerTab` with header, footer, and a player cell. The Tab key was pressed, but this UI controller does not keep it held long enough to display Minecraft's player list. Capture remains pending; a manual held-Tab capture is still needed.
+- **Alt text:** A custom player list shows its header, the Developer profile head and name, ping bars, and footer.
+- **Caption:** Local Crucible Tab list with a custom header, one player cell, ping, and footer.
+- **Reproduction state:** The local harness sent a `PlayerTab` with custom header, footer, and a player cell to the connected `Developer` profile. Captured manually with Tab held while pressing F2. This verifies the single-player cell; a multi-player layout was not tested.
+- **Image:** ![A custom player list shows its header, the Developer profile head and name, ping bars, and footer.](wiki-assets/screenshots/player-list.png)
 
 ### Scoreboard
 
