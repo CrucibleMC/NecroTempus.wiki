@@ -22,7 +22,7 @@ This report describes the scope and evidence of the English NecroTempus Wiki as 
 | Development, contribution, troubleshooting, and release guidance | [Development](Development), [Contributing](Contributing), [Troubleshooting](Troubleshooting), [Release notes](Release-notes) |
 | Public Java API | [Server API](Server-API), [ActionBar API](ActionBar-API), [BossBar API](BossBar-API), [Title API](Title-API), [PlayerTab API](PlayerTab-API), [Glow API](Glow-API) |
 
-The config reference lists all 22 settings declared by `NecroTempusConfig`, including defaults and the settings that depend on Angelica. The API references were checked against the public Java classes at the revision above. The existing Wiki pages [Bukkit API additions](Bukkit-Implemented-APIs) and [CraftTweaker support](Craft-Tweaker-%28Mine-Tweaker%29-Support) were preserved.
+The config reference lists all 22 settings declared by `NecroTempusConfig`, including defaults and the settings that depend on Angelica. The API references were checked against the public Java classes at the revision above. The legacy [CraftTweaker support](Craft-Tweaker-%28Mine-Tweaker%29-Support) URL now points to the canonical [CraftTweaker](CraftTweaker) guide; [Bukkit API additions](Bukkit-Implemented-APIs) remains intact.
 
 ## Captures
 
