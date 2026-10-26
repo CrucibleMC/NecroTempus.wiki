@@ -16,7 +16,6 @@ NecroTempus connects Crucible server APIs to compatible clients and backports se
 - [Modern fonts](Modern-Fonts)
 - [Chat heads](Chat-Heads)
 - [Server detection and integrations](Compatibility)
-- [Crucible and mod integrations](Compatibility)
 
 ## Requirements
 
