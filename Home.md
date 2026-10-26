@@ -24,21 +24,39 @@ NecroTempus connects Crucible server APIs to compatible clients and backports se
 - Omniconfig.
 - A Mixin provider; the README names version 0.8.5 or newer and UniMixins as an example. The checked-in Mixin configurations declare `minVersion` as `0.8.5-GTNH`; see [Installation](Installation) for this version detail and a maintainer TODO.
 
-## Quick links
+## Wiki navigation
 
-- [Installation](Installation)
-- [Configuration](Configuration)
-- [Feature index](Features)
-- [Server API overview](Server-API)
-- [CraftTweaker](CraftTweaker)
-- [Compatibility](Compatibility)
-- [Troubleshooting](Troubleshooting)
-- [Development](Development)
-- [Contributing](Contributing)
-- [Release notes guidance](Release-notes)
-- [Source evidence](Source-evidence)
-- [Screenshot manifest](Screenshot-manifest)
-- [Coverage report](Coverage-report)
+- Getting started
+  - [Installation](Installation)
+  - [Configuration](Configuration)
+  - [Feature index](Features)
+    - [Boss bars](Boss-Bars)
+    - [Titles](Titles)
+    - [Action bars](Action-Bars)
+    - [Player list](Player-List)
+    - [Scoreboard](Scoreboard)
+    - [Entity glow](Entity-Glow)
+    - [Custom glyphs](Custom-Glyphs)
+    - [Modern fonts](Modern-Fonts)
+    - [Chat heads](Chat-Heads)
+- APIs and scripting
+  - [Server API overview](Server-API)
+  - [ActionBar API](ActionBar-API)
+  - [BossBar API](BossBar-API)
+  - [Title API](Title-API)
+  - [PlayerTab API](PlayerTab-API)
+  - [Glow API](Glow-API)
+  - [CraftTweaker](CraftTweaker)
+- Support and maintenance
+  - [Compatibility and integrations](Compatibility)
+  - [Troubleshooting](Troubleshooting)
+  - [Development](Development)
+  - [Contributing](Contributing)
+  - [Release notes guidance](Release-notes)
+- Reference and coverage
+  - [Source evidence](Source-evidence)
+  - [Screenshot manifest](Screenshot-manifest)
+  - [Coverage report](Coverage-report)
 
 ## See also
 

@@ -22,7 +22,7 @@ This report describes the scope and evidence of the English NecroTempus Wiki as 
 | Development, contribution, troubleshooting, and release guidance | [Development](Development), [Contributing](Contributing), [Troubleshooting](Troubleshooting), [Release notes](Release-notes) |
 | Public Java API | [Server API](Server-API), [ActionBar API](ActionBar-API), [BossBar API](BossBar-API), [Title API](Title-API), [PlayerTab API](PlayerTab-API), [Glow API](Glow-API) |
 
-The config reference lists all 22 settings declared by `NecroTempusConfig`, including defaults and the settings that depend on Angelica. The API references were checked against the public Java classes at the revision above. The existing Wiki pages [Bukkit API additions](Bukkit-Implemented-APIs) and [CraftTweaker support](Craft-Tweaker-(Mine-Tweaker)-Support) were preserved.
+The config reference lists all 22 settings declared by `NecroTempusConfig`, including defaults and the settings that depend on Angelica. The API references were checked against the public Java classes at the revision above. The existing Wiki pages [Bukkit API additions](Bukkit-Implemented-APIs) and [CraftTweaker support](Craft-Tweaker-%28Mine-Tweaker%29-Support) were preserved.
 
 ## Captures
 
@@ -43,7 +43,9 @@ The [screenshot manifest](Screenshot-manifest) has 10 entries, one for each inde
 
 - Source claims are pinned to the revision above and indexed in [Source evidence](Source-evidence).
 - Gradle task discovery was checked with `gradlew.bat tasks --all`; the client was launched to produce the captures. The Gradle test suite and a full build were not run as part of this documentation change.
-- Internal links, image paths, Markdown structure, and preservation of existing Wiki pages are checked in the final publication pass.
+- The final local scan checked 30 Wiki Markdown pages (28 planned pages and two preserved legacy pages), all internal page links, paired code fences, duplicate headings, and local image targets. It found no broken links, missing images, unpaired fences, or duplicate headings.
+- All six Markdown image references resolve to the two real PNGs. The manifest contains 10 visual states: three complete and seven pending.
+- The planned page inventory and both preserved legacy pages are present. `git diff --check` is clean; no pre-existing Wiki page is deleted.
 
 ## See also
 
