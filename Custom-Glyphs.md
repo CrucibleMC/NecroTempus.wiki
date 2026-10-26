@@ -32,6 +32,12 @@ The `resource` value is a Minecraft resource location and must resolve to a text
 
 Render the target character in chat or another font-rendered UI. Check that it draws the configured texture and that the selected fit mode and padding match the intended layout.
 
+### Captured example
+
+![The client chat shows the shipped cake texture for the custom glyph alongside Greek and Cyrillic text.](wiki-assets/screenshots/glyphs-modern-fonts-chat.png)
+
+*In a local Minecraft 1.7.10 client, the shipped U+1F7F glyph rendered as the cake texture. See the [screenshot manifest](Screenshot-manifest) for the capture state.*
+
 ## See also
 
 - [Modern fonts](Modern-Fonts)

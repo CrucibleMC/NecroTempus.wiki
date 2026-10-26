@@ -16,6 +16,12 @@ NecroTempus ships `nonlatin_european.png` and `accented.png` atlases with a corr
 
 Display text containing a character present in the shipped atlas, such as accented, Greek, or Cyrillic text, and confirm the glyph is drawn instead of a missing-character box. The available characters are defined by the `chars` arrays in the provider file.
 
+### Captured example
+
+![Greek and Cyrillic text rendered in the modern font atlas in client chat.](wiki-assets/screenshots/glyphs-modern-fonts-chat.png)
+
+*The local Minecraft 1.7.10 client rendered `Γειά Жуки` from the shipped font atlas. See the [screenshot manifest](Screenshot-manifest) for the capture state.*
+
 ## See also
 
 - [Custom glyphs](Custom-Glyphs)
